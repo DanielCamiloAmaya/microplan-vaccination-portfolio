@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="description" content="An independent, synthetic demonstration of vaccination campaign coordination.">
+  <title>Microplan · Campaign coordination demo</title>
+  <link rel="icon" type="image/svg+xml" href="./mark.svg">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./demo.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#workspace">Skip to workspace</a>
+  <aside class="sidebar">
+    <div class="brand"><img src="./mark.svg" width="36" height="36" alt=""> <div><strong>Microplan</strong><span>Vacunación 2.0</span></div></div>
+    <nav aria-label="Demo workflows">
+      <button type="button" data-view="overview" aria-current="page">Campaign overview</button>
+      <button type="button" data-view="import">Import preview</button>
+      <button type="button" data-view="sync">Sync queue</button>
+    </nav>
+    <a class="case-link" href="https://github.com/DanielCamiloAmaya/microplan-vaccination-portfolio">View case study ↗</a>
+  </aside>
+  <main id="workspace" tabindex="-1">
+    <header class="topline"><span>Vaccination operations</span><span class="demo-label"><i aria-hidden="true"></i>Synthetic demo</span></header>
+    <div id="panel"></div>
+    <div id="announcement" class="sr-only" role="status"></div>
+    <noscript>This demo uses JavaScript to display the synthetic campaign and simulate workflows.</noscript>
+  </main>
+</body>
+</html>

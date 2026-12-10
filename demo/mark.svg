@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Microplan portfolio mark">
-  <rect width="36" height="36" rx="9" fill="#b6c5ff"/>
-  <path d="M9 25V11l5 5 4-5 4 5 5-5v14" stroke="#142249" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-  <path d="M14 25h8" stroke="#142249" stroke-width="2.5" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 44 44">
+<title>Microplan</title>
+<rect x="1" y="1" width="42" height="42" rx="10" fill="#e5f3f0" stroke="#cee5e0"/>
+<path d="M12 31V14l5 5 5-5 5 5 5-5v17M17 31h10" fill="none" stroke="#087874" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

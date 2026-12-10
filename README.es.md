@@ -2,13 +2,13 @@
 
 **Sistema en producción para coordinar campañas de vacunación en Colombia**
 
-[Demo interactiva en inglés](https://danielcamiloamaya.github.io/microplan-vaccination-portfolio/) · [English](README.md) · [Arquitectura](docs/architecture.md) · [Decisiones de ingeniería](docs/engineering-challenges.md)
+[Demo interactiva](https://danielcamiloamaya.github.io/microplan-vaccination-portfolio/) · [English](README.md) · [Arquitectura](docs/architecture.md) · [Decisiones de ingeniería](docs/engineering-challenges.md)
 
-![Tablero sintético de campaña con matriz por equipo y fecha y detalle de la jornada seleccionada](assets/screenshots/campaign-overview.png)
+![Recreación del tablero de Microplan con indicadores y tendencias de una campaña ficticia](assets/screenshots/campaign-overview.png)
 
 ## Descripción del proyecto
 
-Microplan Vacunación 2.0 reúne la planeación, el registro en campo, los soportes y la revisión de supervisores en un flujo común. Este portafolio describe la aplicación en producción e incluye una demostración independiente con datos sintéticos.
+Microplan Vacunación 2.0 reúne la planeación, el registro en campo, los soportes y la revisión de supervisores en un flujo común. Este portafolio describe la aplicación en producción. La demostración en español recrea pantallas y flujos seleccionados con datos ficticios.
 
 ## Problema
 
@@ -68,7 +68,7 @@ La aplicación utiliza activación de cuenta, autenticación multifactor para pe
 
 ## Interfaz y experiencia de usuario
 
-La web se adapta a escritorio y móvil. Los equipos consultan su programación y el estado de guardado. Los supervisores filtran los equipos autorizados y acceden a las evidencias. En la demo se puede recorrer la matriz, revisar una importación sintética o simular pérdida y recuperación de conexión. [Recorrido de la demo](demo/README.md)
+La web se adapta a escritorio y móvil. Los equipos consultan su programación y el estado de guardado. Los supervisores filtran los equipos autorizados y acceden a las evidencias. La demo recrea la navegación y el diseño de la aplicación real. Permite abrir una jornada, revisar un cargue de ejemplo, explorar rondas de seguimiento y simular la pérdida y recuperación de conexión. Se ejecuta en el navegador y cubre flujos seleccionados. El sistema en producción incorpora autenticación, persistencia, almacenamiento de evidencias y módulos adicionales. [Recorrido de la demo](demo/README.md)
 
 ## Pertinencia académica y de investigación
 

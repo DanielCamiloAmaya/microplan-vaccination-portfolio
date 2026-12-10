@@ -4,11 +4,11 @@
 
 [Interactive demo](https://danielcamiloamaya.github.io/microplan-vaccination-portfolio/) · [Español](README.es.md) · [Architecture](docs/architecture.md) · [Engineering decisions](docs/engineering-challenges.md)
 
-![Synthetic campaign dashboard with a team-by-day matrix and selected session details](assets/screenshots/campaign-overview.png)
+![Recreated Microplan dashboard showing indicators and trends with synthetic data](assets/screenshots/campaign-overview.png)
 
 ## Project overview
 
-Microplan Vacunación 2.0 brings campaign planning, field records, supporting evidence and supervisory review into a shared workflow. This portfolio documents the production application and includes an independently built browser demo that uses synthetic campaign data.
+Microplan Vacunación 2.0 brings campaign planning, field records, supporting evidence and supervisory review into a shared workflow. This portfolio documents the production application. Its Spanish-language demo recreates selected screens and workflows with fictional data.
 
 ## Problem statement
 
@@ -79,7 +79,7 @@ The system uses account activation, administrative multi-factor authentication, 
 
 ## User interface and user experience
 
-The web application adapts to desktop and mobile. Field views focus on assigned work and its save status, while supervisors can filter across accessible teams and inspect supporting evidence. In the demo, select a cell in the campaign matrix, review a synthetic import, or simulate connectivity loss and recovery. [Demo walkthrough](demo/README.md)
+The web application adapts to desktop and mobile. Field views focus on assigned work and its save status, while supervisors can filter across accessible teams and inspect supporting evidence. The demo mirrors the production navigation and layout. It lets readers open a session, review a sample import, explore follow-up rounds and simulate connectivity loss and recovery. Its in-browser implementation covers selected workflows. The production application has server-side authentication, record persistence, evidence storage and additional modules. [Demo walkthrough](demo/README.md)
 
 ## Research and innovation relevance
 
